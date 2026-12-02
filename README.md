@@ -1,7 +1,7 @@
 # monitor-preco
 Monitorar preco de produtos para Emanuel e notificar.
 
-Hoje acompanha a **Bambu Lab A1 Combo (AMS Lite)** e avisa pelo [ntfy](https://ntfy.sh) quando alguma loja chega a **R$ 4.200,00 ou menos**.
+Hoje acompanha a **Bambu Lab A1 Combo (AMS Lite)** e avisa pelo [ntfy](https://ntfy.sh) quando alguma loja chega a **R$ 3.700,00 ou menos**.
 
 ## Lojas
 KaBuM (dois anúncios), Amazon, NIC3D e 3D Prime. A lista fica em `LOJAS`, no `monitor.py`.

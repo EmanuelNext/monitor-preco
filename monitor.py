@@ -9,7 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 
 PRODUTO = "Bambu Lab A1 Combo (AMS Lite)"
-PRECO_ALVO = 4200.00
+PRECO_ALVO = 3700.00
 # Abaixo disso é quase certo que o anúncio é de outro produto (A1 mini, só o AMS, peça)
 PRECO_MINIMO_PLAUSIVEL = 2500.00
 
