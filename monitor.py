@@ -231,8 +231,9 @@ def main():
 
 
 if __name__ == "__main__":
-    if sys.stdout is None:
-        # Tarefa agendada roda com pythonw, que não tem console: a saída vai para um arquivo
+    # Tarefa agendada roda com pythonw, que não tem console: a saída vai para um arquivo.
+    # O pythonw de uma .venv não deixa sys.stdout como None, por isso o nome do executável também conta
+    if sys.stdout is None or Path(sys.executable).name.lower() == "pythonw.exe":
         sys.stdout = sys.stderr = open(PASTA / "monitor.log", "a", encoding="utf-8", buffering=1)
         print(f"--- {datetime.now():%d/%m/%Y %H:%M}")
     main()
